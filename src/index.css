@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 38 25% 94%;
+    --foreground: 155 28% 14%;
+    --card: 38 25% 94%;
+    --card-foreground: 155 28% 14%;
+    --popover: 38 25% 94%;
+    --popover-foreground: 155 28% 14%;
+    --primary: 18 67% 47%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 37 35% 85%;
+    --secondary-foreground: 155 28% 14%;
+    --muted: 37 35% 85%;
+    --muted-foreground: 155 28% 40%;
+    --accent: 43 78% 46%;
+    --accent-foreground: 155 28% 14%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 37 25% 80%;
+    --input: 37 25% 80%;
+    --ring: 18 67% 47%;
+    --radius: 0.625rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-parchment text-deep-forest font-body antialiased;
+  }
+}
+
+@layer components {
+  .section-container {
+    @apply max-w-[1200px] mx-auto px-6 lg:px-8;
+  }
+
+  .label-tag {
+    @apply font-body text-xs font-medium uppercase tracking-[0.15em] text-terracotta;
+  }
+
+  .nav-link {
+    @apply relative font-body text-sm font-medium uppercase tracking-[0.08em] text-deep-forest;
+  }
+
+  .nav-link::after {
+    content: '';
+    @apply absolute bottom-0 left-0 w-0 h-[1.5px] bg-terracotta transition-all duration-300 ease-out;
+  }
+
+  .nav-link:hover::after {
+    @apply w-full;
+  }
+}
